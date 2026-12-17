@@ -1,0 +1,20 @@
+# Лекції (не публікуються)
+lessons/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Тимчасові файли Office (з'являються, коли документ відкритий у Word)
+~$*
+
+# Системні файли
+desktop.ini
+Thumbs.db
+.DS_Store
